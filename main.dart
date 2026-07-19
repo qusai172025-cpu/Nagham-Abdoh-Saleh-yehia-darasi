@@ -1,6 +1,5 @@
 import 'dart:io';
 
-//import 'class3.dart';
 List<Person> ListOFPersons=[];
 
 abstract class Person{
